@@ -5,3 +5,5 @@ spacy
 python-docx
 PyPDF2
 requests
+pdfplumber
+python-dotenv
