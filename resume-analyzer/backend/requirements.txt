@@ -1,0 +1,7 @@
+Flask
+flask-cors
+pyresparser
+spacy
+python-docx
+PyPDF2
+requests
